@@ -7,9 +7,9 @@ def json_to_markdown(json_path, md_output_path):
     with open(json_path, "r", encoding="utf-8") as f:
         vocab = json.load(f)
 
-    # Sort and group by first letter
+    # Sort case-insensitively and group by first letter
     grouped = defaultdict(list)
-    for word, definition in sorted(vocab.items()):
+    for word, definition in sorted(vocab.items(), key=lambda item: (item[0].lower(), item[0])):
         first_letter = word[0].upper()
         if first_letter in string.ascii_uppercase:
             grouped[first_letter].append((word, definition))
@@ -40,7 +40,6 @@ def json_to_markdown(json_path, md_output_path):
         for word, definition in grouped[letter]:
             lines.append(f"**{word}** - {definition}\n")
         lines.append("")  # spacing
-        # lines.append("")
         header_count += 1
 
     # Save output

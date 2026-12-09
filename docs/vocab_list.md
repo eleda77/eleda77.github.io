@@ -282,8 +282,6 @@ These are some words I have collected over the past few months, many of them com
 
 
 ### B {#header-title-2}
-**Briticism** - an idiom used in Britain but not in other English-speaking countries
-
 **baccarat** - a card game played in casinos in which two or more punters gamble against the banker
 
 **badinage** - playful repartee, banter
@@ -435,6 +433,8 @@ These are some words I have collected over the past few months, many of them com
 **brilliantine** - scented oil used on men's hair to make it look glossy; shiny dress fabric made from cotton and mohair or cotton and worsted
 
 **brindle** - a brownish or tawny color of animal fur, with streaks of other color
+
+**Briticism** - an idiom used in Britain but not in other English-speaking countries
 
 **broch** - a prehistoric circular stone tower of a kind found in northern Scotland, Orkney, and Shetland
 
@@ -1580,8 +1580,6 @@ These are some words I have collected over the past few months, many of them com
 
 
 ### J {#header-title-10}
-**Judas goat** - a goat that has been specially trained to lead sheep or other livestock, especially to the slaughtering place in a stockyard or meat processing facility
-
 **jag** - a sharp projection
 
 **jemmy** - a short crowbar used by a burglar to force open a window or door (jimmy)
@@ -1599,6 +1597,8 @@ These are some words I have collected over the past few months, many of them com
 **josser** - (derogatory) a man, typically an old man or one regarded with some contempt
 
 **jounce** - move up and down suddenly
+
+**Judas goat** - a goat that has been specially trained to lead sheep or other livestock, especially to the slaughtering place in a stockyard or meat processing facility
 
 **junket** - a pleasure trip, often funded by someone else
 
@@ -2516,8 +2516,6 @@ These are some words I have collected over the past few months, many of them com
 
 
 ### S {#header-title-19}
-**Svengali** - a person who exercises a controlling or mesmeric influence on another, especially for a sinister purpose
-
 **sachet** - a small perfumed bag used to scent clothes
 
 **sacrephobia** - fear of religious iconography and holy water
@@ -2857,6 +2855,8 @@ These are some words I have collected over the past few months, many of them com
 **suspire** - breathe
 
 **sutler** - a person who followed an army and sold provisions to the soldiers
+
+**Svengali** - a person who exercises a controlling or mesmeric influence on another, especially for a sinister purpose
 
 **swale** - low-lying or depressed and often wet stretch of land
 
