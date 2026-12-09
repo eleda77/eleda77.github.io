@@ -38,7 +38,8 @@ def main():
     vocab = load_vocab(json_path)
     updated_vocab = add_words_loop(vocab)
     save_vocab(updated_vocab, json_path)
-    print(f"Vocabulary updated and saved to '{json_path}'.")
+    total_words = len(updated_vocab)
+    print(f"Vocabulary updated and saved to '{json_path}'. Total words: {total_words}")
 
 if __name__ == "__main__":
     main()
