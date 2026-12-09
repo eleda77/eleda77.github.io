@@ -82,6 +82,8 @@ These are some words I have collected over the past few months, many of them com
 
 **agoggle** - staring with wide eyes (I'm assuming this is an earlier form of agog)
 
+**agronomy** - the science of soil management and crop production
+
 **alack** - an expression of regret or dismay
 
 **albedo** - the proportion of the incident light or radiation that is reflected by a surface, typically that of a planet or moon
@@ -140,6 +142,8 @@ These are some words I have collected over the past few months, many of them com
 
 **anodyne** - not likely to provoke dissent or offense; inoffensive, often deliberately so
 
+**anomia** - a form of aphasia in which the patient is unable to recall the names of everyday objects
+
 **anomie** - lack of the usual social or ethical standards in an individual or group
 
 **anorak** - a studious or obsessive person with unfashionable and largely solitary interests; nerd
@@ -147,6 +151,8 @@ These are some words I have collected over the past few months, many of them com
 **anoxy** - greatly deficient in oxygen
 
 **antemeridian** - occurring before noon (in the forenoon)
+
+**anticyclone** - a weather system with high atmospheric pressure at its center, around which air slowly circulates in a clockwise (northern hemisphere) or counterclockwise (southern hemisphere) direction
 
 **antimacassar** - a piece of cloth put over the back of a chair to protect it from grease and dirt or as an ornament
 
@@ -164,7 +170,11 @@ These are some words I have collected over the past few months, many of them com
 
 **aposiopesis** - the device of suddenly breaking off in speech
 
+**apostate** - a person who renounces a religious or political belief or principle
+
 **apothegm** - a concise saying or maxim; an aphorism
+
+**apothem** - a line from the center of a regular polygon at right angles to any of its sides
 
 **apotheosis** - the highest point in the development of something; culmination or climax; the elevation of someone to divine status; deification
 
@@ -187,6 +197,8 @@ These are some words I have collected over the past few months, many of them com
 **arcology** - an ideal integrated city contained within a massive vertical structure, allowing maximum conservation of the surrounding environment
 
 **arenaceous** - resembling, made of, or containing sand or sandy particles
+
+**argonaut** - a person in quest of something dangerous but rewarding; adventurer; a small floating octopus
 
 **argosy** - a large merchant ship, originally one from Ragusa (now Dubrovnik) or Venice; an opulent supply
 
@@ -300,6 +312,8 @@ These are some words I have collected over the past few months, many of them com
 
 **barbican** - the outer defense of a castle or walled city, especially a double tower above a gate or drawbridge
 
+**barquentine** - a sailing ship similar to a bark but square-rigged only on the foremast
+
 **bartizan** - an overhanging corner turret at the top of a castle or church tower
 
 **barton** - a farmyard
@@ -398,6 +412,8 @@ These are some words I have collected over the past few months, many of them com
 
 **brancard** - a litter hung on poles, carried between two horses, one in front and the other behind
 
+**brassard** - a band worn on the sleeve, typically having an identifying mark and worn with a uniform
+
 **brassica** - a plant of a genus that includes cabbage, turnip, Brussels sprout, and mustard
 
 **braze** - form, fix, or join by soldering with an alloy of copper and zinc at high temperature
@@ -411,6 +427,8 @@ These are some words I have collected over the past few months, many of them com
 **breviloquent** - (of a person, speech, or style of writing) using very few words; concise
 
 **brewski** - a bottle, can, or glass of beer
+
+**brickbat** - a piece of brick, typically when used as a weapon; a remark or comment which is highly critical and typically insulting
 
 **bricolage** - something constructed or created from a diverse range of available things
 
@@ -437,6 +455,8 @@ These are some words I have collected over the past few months, many of them com
 **bumfuzzle** - to confuse or fluster
 
 **bung** - a stopper for closing a hole in a container; block something by overfilling it
+
+**bunkum** - nonsense
 
 **bure** - a large house or temple in the Fiji islands; or a moderate yellowish-brown color
 
@@ -612,6 +632,8 @@ These are some words I have collected over the past few months, many of them com
 
 **chinoiserie** - the imitation or evocation of Chinese motifs and techniques in Western art, furniture, and architecture, especially in the 18th century
 
+**chinwag** - a chat
+
 **chiral** - asymmetric in such a way that the structure and its mirror image are not superimposable
 
 **chirr** - (of an insect) make a prolonged low trilling sound
@@ -627,6 +649,8 @@ These are some words I have collected over the past few months, many of them com
 **chronocentricity** - the egotism that one’s own generation is poised on the very cusp of history
 
 **chthonic** - concerning, belonging to, or inhabiting the underworld
+
+**chuckhole** - a hole or rut in a road or track
 
 **chuffed** - very pleased
 
@@ -644,6 +668,8 @@ These are some words I have collected over the past few months, many of them com
 
 **circs** - short for circumstances
 
+**circumscribe** - restrict (something) within limits
+
 **cittern** - a Renaissance stringed instrument like a guitar with a flat pear-shaped body
 
 **cladding** - the application of one material over another to provide a skin or layer (noun form of clad)
@@ -653,6 +679,8 @@ These are some words I have collected over the past few months, many of them com
 **cladistics** - a method of classification of animals and plants according to the proportion of measurable characteristics that they have in common
 
 **claggy** - tending to form clots; sticky; (of weather) damp and overcast or misty
+
+**clancular** - secret and often underhanded; clandestine
 
 **clary** - an aromatic herbaceous plant of the mint family, some kinds of which are used as culinary and medicinal herbs
 
@@ -700,11 +728,15 @@ These are some words I have collected over the past few months, many of them com
 
 **compendious** - containing or presenting the essential facts of something in a comprehensive but concise way
 
+**complantation** - the art of mixing grape varieties in a terroir
+
 **compline** - a service of evening prayers forming part of the Divine Office of the Western Christian Church, traditionally said (or chanted) before retiring for the night
 
 **comptroller** - a controller (used in the title of some financial officers)
 
 **compère** - a person who introduces the performers or contestants in a variety show; host
+
+**concatervate** - to crowd together; heap together
 
 **concinnitous** - skilfully put together or joined
 
@@ -745,6 +777,8 @@ These are some words I have collected over the past few months, many of them com
 **cornopean** - an early name for the cornet (instrument)
 
 **corolla** - the petals of a flower, typically forming a whorl within the sepals and enclosing the reproductive organs
+
+**corsair** - a pirate; a pirate ship
 
 **corselet** - a piece of defensive armour covering the body
 
@@ -820,6 +854,8 @@ These are some words I have collected over the past few months, many of them com
 
 **curvet** - a prancing leap of a horse in which the hind legs are raised just before the forelegs touch the ground
 
+**cuspidor** - a metal or earthenware pot typically having a funnel-shaped top, used for spitting into
+
 **cussed** - stubborn; annoying
 
 **cyclotron** - a particle accelerator that uses magnetic and electric fields to speed up charged particles to very high speeds
@@ -877,6 +913,8 @@ These are some words I have collected over the past few months, many of them com
 **deliquium** - loss of consciousness; fainting; (literary) a disappearance or absence, esp of light during an eclipse
 
 **delirium tremens** - a rapid onset of confusion usually caused by withdrawal from alcohol
+
+**demake** - a remake of a modern video game for an older platform
 
 **demesne** - the part of a lord's land that he kept for his own use; property or territory
 
@@ -1082,6 +1120,8 @@ These are some words I have collected over the past few months, many of them com
 
 **espial** - the action of watching or catching sight of something or someone or the fact of being seen
 
+**estival** - belonging to or appearing in summer
+
 **esurient** - hungry or greedy
 
 **etiolated** - (of a plant) pale and drawn out due to a lack of light; having lost vigor or substance; feeble
@@ -1136,6 +1176,8 @@ These are some words I have collected over the past few months, many of them com
 
 **falchion** - a broad, slightly curved sword with the cutting edge on the convex side
 
+**fane** - a temple or shrine
+
 **farinaceous** - consisting of or containing starch
 
 **farouche** - sullen or shy in company
@@ -1185,6 +1227,8 @@ These are some words I have collected over the past few months, many of them com
 **fletcherize** - to reduce (food) to tiny particles especially by prolonged chewing
 
 **fletton** - a type of relatively soft and porous brick made from Oxford clay
+
+**flimflam** - nonsensical or insincere talk; a confidence game
 
 **flitch** - a slab of timber cut from a tree trunk, usually from the outside; a side of bacon
 
@@ -1296,6 +1340,8 @@ These are some words I have collected over the past few months, many of them com
 
 **geodesic** - relating to or denoting the shortest possible line between two points on a sphere or other curved surface
 
+**geomancy** - the art of placing or arranging buildings or other sites auspiciously
+
 **gillie** - (in Scotland) a man or boy who attends someone on a hunting or fishing expedition
 
 **gimlet** - a small T-shaped tool with a screw-tip for boring holes
@@ -1357,6 +1403,8 @@ These are some words I have collected over the past few months, many of them com
 **guerdon** - a reward or recompense
 
 **guff** - trivial or foolish talk or ideas
+
+**guidon** - a pennant that narrows to a point or fork at the free end, especially one used as the standard of a light cavalry regiment
 
 **guimpe** - a blouse worn under a jumper or pinafore; a wide cloth used by some nuns to cover the neck and shoulders
 
@@ -1422,11 +1470,13 @@ These are some words I have collected over the past few months, many of them com
 
 **historiated** - of an initial letter in an illuminated manuscript) decorated with designs representing scenes from the text
 
-**hoar** - showing characteristics of age, especially having grey or white hair
+**hoar** - grayish white; gray or gray-haired with age
 
 **hoary** - grayish white; (of a person) having gray or white hair; aged; used in names of animals and plants covered with whitish fur or short hairs; old and trite
 
 **hod** - a builder's V-shaped open trough on a pole, used for carrying bricks and other building materials; a coal scuttle
+
+**hogback** - a long hill or mountain ridge with steep sides
 
 **hoi polloi** - the masses; the common people
 
@@ -1445,6 +1495,8 @@ These are some words I have collected over the past few months, many of them com
 **hoyden** - a girl who behaves in a boyish manner
 
 **humdinger** - a remarkable or outstanding person or thing of its kind
+
+**humidor** - an airtight container for keeping cigars or tobacco moist
 
 **hummock** - a hillock, knoll, or mound
 
@@ -1511,6 +1563,8 @@ These are some words I have collected over the past few months, many of them com
 **inspiration** - the act of inhaling or drawing in breath
 
 **intabulation** - an arrangement of a vocal or ensemble piece for keyboard, lute, or other plucked string instrument, written in tablature
+
+**intellection** - the action or process of understanding, as opposed to imagination
 
 **interoception** - perception or awareness of the inner state of the body
 
@@ -1618,6 +1672,8 @@ These are some words I have collected over the past few months, many of them com
 
 **lazar** - a poor and diseased person, especially one afflicted by a feared, contagious disease such as leprosy
 
+**lazarette** - a small compartment below the deck in the after end of a vessel, used for stores
+
 **leaven** - something that modifies or lightens
 
 **lectrology** - the study of beds and their surroundings (Pratchett made this up)
@@ -1643,6 +1699,8 @@ These are some words I have collected over the past few months, many of them com
 **licit** - not forbidden; lawful
 
 **ligature** - a thing used for tying or binding something tightly; (in music) a slur or tie; a character consisting of two or more joined letters, e.g. æ
+
+**lightsome** - merry and carefree; gracefully nimble
 
 **limner** - an illuminator of manuscripts
 
@@ -1926,6 +1984,8 @@ These are some words I have collected over the past few months, many of them com
 
 **obverse** - the side of a coin or medal bearing the head or main design;  the opposite or counterpart of a fact or truth
 
+**oenophile** - a connoisseur of wines
+
 **offing** - the part of the deep sea seen from the shore; the near or foreseeable future
 
 **offish** - aloof or distant in manner; not friendly
@@ -1936,11 +1996,17 @@ These are some words I have collected over the past few months, many of them com
 
 **oleaginous** - rich in, covered with, or producing oil, oily; exaggeratedly and distastefully complimentary; obsequious
 
+**oligomenorrhea** - an abnormal bleeding pattern where menstrual bleeding occurs at intervals of greater than 35 days, with fewer than 9 periods in a year
+
+**oligopoly** - a state of limited competition, in which a market is shared by a small number of producers or sellers
+
 **oneironaut** - a person who explores dream worlds, usually associated with lucid dreaming
 
 **oocyte** - a cell in an ovary which may undergo meiotic division to form an ovum
 
 **oracular** - relating to an oracle; (of an utterance, advice, etc.) hard to interpret; enigmatic
+
+**ordnance** - mounted guns; artillery
 
 **ordure** - excrement; dung; something regarded as vile or abhorrent
 
@@ -2034,6 +2100,10 @@ These are some words I have collected over the past few months, many of them com
 
 **paternoster** - a lift consisting of a series of linked compartments moving continuously on an endless belt
 
+**pathoplasticity** - the variability in the specific manifestations of a disease, shaped by events in a patient's life
+
+**patois** - the jargon or informal speech used by a particular social group
+
 **pavonated** - colored like the neck of a peacock; of or having a brilliant bluish-green color
 
 **payola** - the practice of bribing someone to use their influence or position to promote a particular product or interest
@@ -2059,6 +2129,8 @@ These are some words I have collected over the past few months, many of them com
 **penetrance** - the extent to which a particular gene or set of genes is expressed in the phenotypes of individuals carrying it, measured by the proportion of carriers showing the characteristic phenotype
 
 **penult** - the penultimate syllable of a word
+
+**percipient** - (of a person) having a good understanding of things; perceptive
 
 **perfervid** - intense and impassioned
 
@@ -2098,6 +2170,8 @@ These are some words I have collected over the past few months, many of them com
 
 **phenophobia** - fear of the sun/sunrise/light
 
+**philately** - the collection and study of postage stamps
+
 **philistine** - a person who is hostile or indifferent to culture and the arts, or who has no understanding of them (or adjective in that it describes someone like that)
 
 **phiz** - a person's face or expression
@@ -2107,6 +2181,8 @@ These are some words I have collected over the past few months, many of them com
 **pianism** - artistry or technical skill in playing the piano, or in composing piano music
 
 **pight** - to pitch or set up (a tent)
+
+**pillion** - a seat for a passenger behind a motorcyclist; a woman's light saddle
 
 **pilliwinks** - an old instrument of torture for the thumbs and fingers (not as cute as it sounds)
 
@@ -2127,6 +2203,8 @@ These are some words I have collected over the past few months, many of them com
 **placket** - an opening or slit in a garment, covering fastenings or giving access to a pocket, or the flap of fabric under such an opening
 
 **plaichant** - a monophonic unison chant of Christian liturgies
+
+**plaint** - an accusation; a charge; a complaint, a lamentation
 
 **planetesimal** - a minute planet; a body that could or did come together with many others under gravitation to form a planet
 
@@ -2200,6 +2278,8 @@ These are some words I have collected over the past few months, many of them com
 
 **potation** - a drink; the action of drinking alcohol; a drinking bout
 
+**potboiler** - a book, painting, or recording produced merely to make the writer or artist a living by catering to popular taste
+
 **potsherd** - a broken piece of ceramic material, especially one found on an archaeological site
 
 **potty** - eccentric, irrational, or having slightly impaired intellectual functioning; extremely enthusiastic about or fond of someone or something
@@ -2215,6 +2295,8 @@ These are some words I have collected over the past few months, many of them com
 **prelatical** - of, relating to, constituting, or resembling a prelate or prelacy
 
 **prestidigator** - a performer who uses tricks and sleight-of-hand to entertain the crowd
+
+**priapic** - relating to or resembling a phallus; relating to male sexuality and sexual activity
 
 **primigravida** - a woman who is pregnant for the first time
 
@@ -2251,6 +2333,8 @@ These are some words I have collected over the past few months, many of them com
 **protean** - tending or able to change frequently or easily; able to do many different things; versatile
 
 **protome** - type of adornment that takes the form of the head and upper torso of either a human or an animal
+
+**proudful** - marked by or full of pride
 
 **prurient** - having or encouraging an excessive interest in sexual matters
 
@@ -2392,6 +2476,8 @@ These are some words I have collected over the past few months, many of them com
 
 **risible** - describing something that would provoke laughter; (of a person) having the faculty or power of laughing; inclined to laugh
 
+**rockhound** - a geologist or amateur collector of mineral specimens
+
 **rogation** - (in the Christian Church) a solemn supplication consisting of the litany of the saints chanted on the three days before Ascension Day
 
 **roister** - enjoy oneself or celebrate in a noisy or boisterous way
@@ -2431,6 +2517,8 @@ These are some words I have collected over the past few months, many of them com
 
 ### S {#header-title-19}
 **Svengali** - a person who exercises a controlling or mesmeric influence on another, especially for a sinister purpose
+
+**sachet** - a small perfumed bag used to scent clothes
 
 **sacrephobia** - fear of religious iconography and holy water
 
@@ -2584,6 +2672,8 @@ These are some words I have collected over the past few months, many of them com
 
 **shew** - old-fashioned spelling of show
 
+**shibboleth** - a custom, principle, or belief distinguishing a particular class or group of people, especially a long-standing one regarded as outmoded or no longer important
+
 **shirr** - bake (an egg without its shell); gather (an area of fabric or part of a garment) by means of drawn or elasticized threads in parallel rows
 
 **shirty** - angry; irritated
@@ -2595,6 +2685,8 @@ These are some words I have collected over the past few months, many of them com
 **shyster** - a person, especially a lawyer, who uses unscrupulous, fraudulent, or deceptive methods in business
 
 **sibship** - a group of offspring having the same two parents
+
+**sibyl** - a woman in ancient times supposed to utter the oracles and prophecies of a god
 
 **sidereal** - of or with respect to the distant stars (i.e. the constellations or fixed stars, not the sun or planets)
 
@@ -2638,6 +2730,8 @@ These are some words I have collected over the past few months, many of them com
 
 **snirt** - an unsuccessfully suppressed snort of laughter
 
+**snivelard** - someone who speaks through the nose; a whiny person
+
 **snood** - a woman's hairnet or fitted head covering
 
 **snooter** - a snooty person
@@ -2657,6 +2751,8 @@ These are some words I have collected over the past few months, many of them com
 **somnambulism** - an abnormal condition of sleep in which motor acts (such as walking) are performed
 
 **sooth** - truth (i.e. in sooth meaning in truth)
+
+**sophomoric** - pretentious or juvenile
 
 **sorbent** - a substance which has the property of collecting molecules of another substance by sorption
 
@@ -2691,6 +2787,8 @@ These are some words I have collected over the past few months, many of them com
 **sphagnum** - a plant of a genus that comprises the peat mosses
 
 **spiffy** - smart in appearance
+
+**spinnaker** - a large three-cornered sail, typically bulging when full, set forward of the mainsail of a yacht when running before the wind
 
 **spinney** - a small area of trees and bushes
 
@@ -2782,6 +2880,8 @@ These are some words I have collected over the past few months, many of them com
 
 **syllabub** - a whipped cream dessert, typically flavored with white wine or sherry
 
+**sylvatic** - relating to or denoting certain diseases when contracted by wild animals, and the pathogens causing them
+
 **syncretism** - the amalgamation or attempted amalgamation of different religions, cultures, or schools of thought
 
 **systolic** - relating to the phase of the heartbeat when the heart contracts and pumps blood from chambers into arteries
@@ -2818,9 +2918,13 @@ These are some words I have collected over the past few months, many of them com
 
 **tensegrity** - the characteristic property of a stable three-dimensional structure consisting of members under tension that are contiguous and members under compression that are not
 
+**tergiversate** - make conflicting or evasive statements; equivocate; change one's loyalties
+
 **terpsichorean** - relating to dancing
 
 **terrapin** - any of various aquatic turtles
+
+**terroir** - the complete natural environment in which a particular wine is produced, including factors such as the soil, topography, and climate;  the characteristic taste and flavor imparted to a wine by the environment in which it is produced
 
 **tessitura** - the range within which most notes of a vocal part fall
 
@@ -2833,6 +2937,8 @@ These are some words I have collected over the past few months, many of them com
 **theosophy** - any of a number of philosophies maintaining that a knowledge of God may be achieved through spiritual ecstasy, direct intuition, or special individual relations
 
 **theriomorphic** - (especially of a deity) having an animal form
+
+**thermocline** - a steep temperature gradient in a body of water such as a lake, marked by a layer above and below which the water is at different temperatures
 
 **thermotropism** - an orienting response to warmth
 
@@ -2922,6 +3028,8 @@ These are some words I have collected over the past few months, many of them com
 
 **trews** - men's clothing for the legs and lower abdomen, a traditional form of tartan trousers from Scottish Highland dress
 
+**triboluminescence** - luminescence due to friction
+
 **triliteral** - consisting of three letters and especially of three consonants
 
 **trilithon** - an ancient stone monument consisting of two upright megaliths carrying a third as a lintel
@@ -2931,6 +3039,8 @@ These are some words I have collected over the past few months, many of them com
 **trireme** - an ancient Greek or Roman war galley with three banks of oars
 
 **triskelion** - a Celtic symbol consisting of three legs or lines radiating from a center
+
+**troth** - faith or loyalty when pledged in a solemn agreement or undertaking; truth
 
 **truckle** - to act in a subservient manner; submit
 
@@ -2963,6 +3073,10 @@ These are some words I have collected over the past few months, many of them com
 **unalloyed** - (chiefly of emotions) complete and unreserved
 
 **underbreath** - whisper, undertone (noun)
+
+**uniparous** - producing a single young at a birth
+
+**unipotent** - (of an immature or stem cell) capable of giving rise to only one cell type
 
 **untrammelled** - not deprived of freedom of action or expression; not restricted or hampered
 
