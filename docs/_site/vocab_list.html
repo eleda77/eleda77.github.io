@@ -46,6 +46,41 @@
 </head>
 <head>
     <link rel="icon" href="/assets/images/favicon.ico" type="image/x-icon">
+    <style>
+      .vocab-search-wrap {
+        margin: 1.25rem 0 1.75rem;
+      }
+      .vocab-search-label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 0.45rem;
+      }
+      .vocab-search-input {
+        width: 100%;
+        max-width: 420px;
+        padding: 0.6rem 1.1rem;
+        font-size: 1rem;
+        color: #1f2937;
+        border: 1.5px solid #9ca3af;
+        border-radius: 8px;
+        background-color: #CFCCCC;
+        outline: none;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+      }
+      .vocab-search-input::placeholder {
+        color: #6b7280;
+      }
+      .vocab-search-input:focus {
+        background-color: #f3f4f6;
+        border-color: #d1d5db;
+        box-shadow: 0 0 0 4px rgba(229, 231, 235, 0.22);
+      }
+      #vocab-search-status {
+        font-size: 0.9rem;
+        margin-top: 0.5rem;
+        opacity: 0.85;
+      }
+    </style>
   </head>
   <body><header class="site-header">
     <div class="wrapper"><a class="site-title" rel="author" href="/">Eleda&#39;s Adventures</a><nav class="site-nav">
@@ -96,18 +131,18 @@
 
     <main class="page-content" aria-label="Content">
       <div class="wrapper">
-        <div class="vocab-search-wrap" style="margin: 1.25rem 0;">
-          <label for="vocab-search" style="display: block; font-weight: 600; margin-bottom: 0.4rem;">
+        <div class="vocab-search-wrap">
+          <label for="vocab-search" class="vocab-search-label">
             Search words or definitions:
           </label>
           <input
             id="vocab-search"
+            class="vocab-search-input"
             type="search"
             placeholder="Type a word (e.g., squiffy)..."
             autocomplete="off"
-            style="width: 100%; max-width: 420px; padding: 0.5rem 0.75rem;"
           />
-          <p id="vocab-search-status" style="font-size: 0.9rem; margin-top: 0.4rem;"></p>
+          <p id="vocab-search-status"></p>
         </div>
 
         <h2 id="header-title-0">A List of Esoteric Words</h2>
