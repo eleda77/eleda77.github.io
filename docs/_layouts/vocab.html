@@ -45,7 +45,89 @@
 
     <main class="page-content" aria-label="Content">
       <div class="wrapper">
+        <div class="vocab-search-wrap" style="margin: 1.25rem 0;">
+          <label for="vocab-search" style="display: block; font-weight: 600; margin-bottom: 0.4rem;">
+            Search words or definitions:
+          </label>
+          <input
+            id="vocab-search"
+            type="search"
+            placeholder="Type a word (e.g., squiffy)..."
+            autocomplete="off"
+            style="width: 100%; max-width: 420px; padding: 0.5rem 0.75rem;"
+          />
+          <p id="vocab-search-status" style="font-size: 0.9rem; margin-top: 0.4rem;"></p>
+        </div>
+
         {{ content }}
+
+        <script>
+        (function () {
+          const input = document.getElementById("vocab-search");
+          const status = document.getElementById("vocab-search-status");
+          if (!input) return;
+
+          const contentRoot = document.querySelector("main.page-content .wrapper") || document.body;
+          const headings = Array.from(contentRoot.querySelectorAll("h3[id^='header-title-']"));
+
+          const navLinkById = new Map();
+          document.querySelectorAll(".pinned-nav a[href^='#']").forEach((link) => {
+            const targetId = link.getAttribute("href").slice(1);
+            if (targetId && link.parentElement) {
+              navLinkById.set(targetId, link.parentElement);
+            }
+          });
+
+          const sections = headings.map((heading) => {
+            const entries = [];
+            let el = heading.nextElementSibling;
+            while (el && !/^H[1-3]$/.test(el.tagName)) {
+              if (el.tagName === "P" && el.querySelector("strong")) {
+                entries.push({
+                  el,
+                  text: el.textContent.toLowerCase()
+                });
+              }
+              el = el.nextElementSibling;
+            }
+            return {
+              heading,
+              navItem: navLinkById.get(heading.id) || null,
+              entries
+            };
+          });
+
+          const totalEntries = sections.reduce((sum, s) => sum + s.entries.length, 0);
+
+          function updateFilter() {
+            const query = input.value.trim().toLowerCase();
+            let visibleCount = 0;
+
+            for (const section of sections) {
+              let sectionMatches = 0;
+              for (const entry of section.entries) {
+                const match = !query || entry.text.includes(query);
+                entry.el.style.display = match ? "" : "none";
+                if (match) sectionMatches += 1;
+              }
+              const hasMatches = sectionMatches > 0;
+              section.heading.style.display = hasMatches ? "" : "none";
+              if (section.navItem) {
+                section.navItem.style.display = hasMatches ? "" : "none";
+              }
+              visibleCount += sectionMatches;
+            }
+
+            if (!query) {
+              status.textContent = "";
+            } else {
+              status.textContent = `Showing ${visibleCount} of ${totalEntries} entries for "${input.value.trim()}".`;
+            }
+          }
+
+          input.addEventListener("input", updateFilter);
+        })();
+        </script>
       </div>
     </main>
 
