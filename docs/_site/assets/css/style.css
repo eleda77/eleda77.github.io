@@ -130,7 +130,7 @@ html {
   font-size: 16px; }
 
 /**
- * Reset some basic elements
+- Reset some basic elements
  */
 body, h1, h2, h3, h4, h5, h6,
 p, blockquote, pre, hr,
@@ -139,7 +139,7 @@ dl, dd, ol, ul, figure {
   padding: 0; }
 
 /**
- * Basic styling
+- Basic styling
  */
 body {
   font: 400 16px/1.5 -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", "Segoe UI Emoji", "Segoe UI Symbol", "Apple Color Emoji", Roboto, Helvetica, Arial, sans-serif;
@@ -157,7 +157,7 @@ body {
   overflow-wrap: break-word; }
 
 /**
- * Set `margin-bottom` to maintain vertical rhythm
+- Set `margin-bottom` to maintain vertical rhythm
  */
 h1, h2, h3, h4, h5, h6,
 p, blockquote, pre,
@@ -171,21 +171,21 @@ hr {
   margin-bottom: 30px; }
 
 /**
- * `main` element
+- `main` element
  */
 main {
   display: block;
   /* Default value of `display` of `main` element is 'inline' in IE 11. */ }
 
 /**
- * Images
+- Images
  */
 img {
   max-width: 100%;
   vertical-align: middle; }
 
 /**
- * Figures
+- Figures
  */
 figure > img {
   display: block; }
@@ -194,7 +194,7 @@ figcaption {
   font-size: 14px; }
 
 /**
- * Lists
+- Lists
  */
 ul, ol {
   margin-left: 30px; }
@@ -204,14 +204,14 @@ li > ol {
   margin-bottom: 0; }
 
 /**
- * Headings
+- Headings
  */
 h1, h2, h3, h4, h5, h6 {
   color: #bbbbbb;
   font-weight: 500; }
 
 /**
- * Links
+- Links
  */
 a {
   color: #5691cd;
@@ -228,7 +228,7 @@ a {
       text-decoration: underline; }
 
 /**
- * Blockquotes
+- Blockquotes
  */
 blockquote {
   color: #999999;
@@ -242,7 +242,7 @@ blockquote {
     font-style: normal; }
 
 /**
- * Code formatting
+- Code formatting
  */
 pre,
 code {
@@ -289,7 +289,7 @@ code.highlighter-rouge {
   border-radius: 3px; }
 
 /**
- * Wrapper
+- Wrapper
  */
 .wrapper {
   max-width: 800px;
@@ -301,7 +301,7 @@ code.highlighter-rouge {
       padding-left: 18px; } }
 
 /**
- * Clearfix
+- Clearfix
  */
 .wrapper:after {
   content: "";
@@ -309,7 +309,7 @@ code.highlighter-rouge {
   clear: both; }
 
 /**
- * Icons
+- Icons
  */
 .orange {
   color: #f66a0a; }
@@ -326,7 +326,7 @@ code.highlighter-rouge {
   overflow: visible; }
 
 /**
- * Tables
+- Tables
  */
 table {
   margin-bottom: 30px;
@@ -352,7 +352,7 @@ table {
       -ms-overflow-style: -ms-autohiding-scrollbar; } }
 
 /**
- * Site header
+- Site header
  */
 .site-header {
   position: relative;
@@ -381,8 +381,10 @@ table {
   background-color: inherit; }
   .site-nav label[for="nav-trigger"], .site-nav #nav-trigger {
     display: none; }
+  .site-nav .page-link,
   .site-nav .nav-item {
     color: #959595; }
+    .site-nav .page-link:not(:last-child),
     .site-nav .nav-item:not(:last-child) {
       margin-right: 15px; }
   @media screen and (max-width: 600px) {
@@ -395,38 +397,46 @@ table {
       border-radius: 5px;
       text-align: right; }
       .site-nav label[for="nav-trigger"] {
-        display: block;
+        display: flex;
+        align-items: center;
+        justify-content: center;
         float: right;
         width: 36px;
         height: 36px;
         cursor: pointer; }
       .site-nav .menu-icon {
-        float: right;
-        width: 36px;
-        height: 26px;
-        line-height: 0;
-        padding-top: 18px;
-        text-align: center; }
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 18px;
+        height: 15px;
+        padding-top: 0;
+        line-height: 1; }
         .site-nav .menu-icon::before {
-          font-family: "Font Awesome 7 Free";
-          font-weight: 900; }
+          display: none; }
+        .site-nav .menu-icon > svg {
+          display: block; }
         .site-nav .menu-icon > svg path {
           fill: #999999; }
       .site-nav #nav-trigger ~ label[for=nav-trigger] .menu-icon::before {
         content: "\f0c9";
         font-size: 1.25em; }
+      .site-nav #nav-trigger ~ .trigger,
       .site-nav #nav-trigger ~ .nav-items {
         clear: both;
         display: none; }
       .site-nav #nav-trigger:checked ~ label[for=nav-trigger] .menu-icon::before {
         content: "\f00d";
         font-size: 1.5em; }
+      .site-nav #nav-trigger:checked ~ .trigger,
       .site-nav #nav-trigger:checked ~ .nav-items {
         display: block;
         padding-bottom: 5px; }
+        .site-nav #nav-trigger:checked ~ .trigger .page-link,
         .site-nav #nav-trigger:checked ~ .nav-items .nav-item {
           margin-left: 20px;
           padding: 5px 10px; }
+      .site-nav .page-link,
       .site-nav .nav-item {
         display: block;
         margin-right: 15px;
@@ -435,7 +445,7 @@ table {
         line-height: 1.5; } }
 
 /**
- * Site footer
+- Site footer
  */
 .site-footer {
   border-top: 1px solid #2b2b2b;
@@ -491,7 +501,7 @@ table {
       padding-right: 0;
       padding-left: 15px; } }
 /**
- * Page content
+- Page content
  */
 .page-content {
   padding: 30px 0;
@@ -518,7 +528,7 @@ table {
   font-size: 1.5rem; }
 
 /**
- * Posts
+- Posts
  */
 .post-header {
   margin-bottom: 30px;
@@ -594,7 +604,7 @@ table {
         border-color: #a6a6a6; }
 
 /**
- * Pagination navbar
+- Pagination navbar
  */
 .pagination {
   display: table;
@@ -626,7 +636,7 @@ table {
         font-weight: bold; }
 
 /**
- * Task-lists
+- Task-lists
  */
 .task-list {
   margin-left: 0;
@@ -656,7 +666,7 @@ table {
       border-color: #999999; }
 
 /**
- * Grid helpers
+- Grid helpers
  */
 @media screen and (min-width: 800px) {
   .one-half {
